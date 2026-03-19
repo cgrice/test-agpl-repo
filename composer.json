@@ -1,0 +1,14 @@
+{
+    "name": "cgrice/agpl-test-package",
+    "description": "Test package with AGPL license for Trivy testing",
+    "type": "library",
+    "license": "AGPL-3.0-only",
+    "autoload": {
+        "psr-4": {
+            "Cgrice\\AgplTest\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=7.4"
+    }
+}
